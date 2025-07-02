@@ -1,7 +1,7 @@
 # Welcome to React InScroll Wiki
 
 <div align="center">
-  <img src="https://github.com/denisetiya/react-inscroll/raw/main/public/logo.png" alt="React InScroll Logo" width="150" height="150" />
+  <img src="https://github.com/denisetiya/react-inscroll/public/logo.png" alt="React InScroll Logo" width="150" height="150" />
   
   **Beautiful scroll animations for modern React applications**
 </div>
